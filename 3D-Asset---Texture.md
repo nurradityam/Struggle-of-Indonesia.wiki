@@ -1,10 +1,22 @@
+**idk, but in reality, aoe named normal map as bump map . https://viscircle.de/what-are-the-differences-between-bump-normal-and-displacement-maps/?lang=en**
 # Diffuse Texture Specification
-1. Naming rule [*_diffuse.ddt]
-2. RGB channel = Diffuse map
-3. Alpha channel = Playercolor/Transparancy/bumpspec/fake transparancy+no bump.
+1. Naming Rule [*filename*_diffuse.ddt] ex: dika_diffuse.ddt
+2. RGB Channel = Diffuse Map
+3. Alpha Channel = Playercolor/Transparancy/bumpspec/fake transparancy+no bump.
 If alpha not defined, will be regular diffuse map.
 
-# Bump Map Texture Specification
-1. naming rule [*_normal.ddt]
-2. RGB channel = normal map
-3. Alpha channel = glossines map
+# Normal Map Texture Specification
+1. Naming Rule [*filename*_normal.ddt] ex: dika_normal.ddt
+2. RGB Channel = normal map
+3. Alpha Channel = Glossines Map [black = not shiny, grey = middle, white = shiny]
+4. Calculate Tangent Space (substance painter) **NEED CHECK**
+5. Normal Map Format = DirectX (Y negative) **NEED CHECK, USE INGAME SHADER TEST OBJECT**
+
+# Texture Conversion
+1. Naming Rule [*filename*_*diffuse/normal*.(*texture tag*).tga] ex: dika_diffuse.(0,1,1,1).tga
+2. Texture Tag For Diffuse = 0,1,1,1 [best quality as possible **NEED CHECK**], 0,1,8,5 [used by Tilanus Commodor tutorial]
+3. Texture Tag For Normal Map = 6,0,9,1 [used by Tilanus Commodor tutorial]
+**ADD CHART FILE SIZE BASED RESOLUTION**
+
+ref:
+http://aoe3.heavengames.com/modding/tutorials/beginner/Texturing/texturing

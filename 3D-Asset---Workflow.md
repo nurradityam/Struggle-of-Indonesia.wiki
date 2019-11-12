@@ -13,4 +13,4 @@
 
 8. If you want to rotate, just modify the pivot (Hierarchy->Adjust Pivot->Affect Pivot Only)
 9. Check object pivot coordinate to origin (0,0,0)
-10. Export as **single object**. format GR2 **[SPECIFY SETTING, but i'm using default]**
+10. Export as **single object**. format GR2 **[SPECIFY SETTING, but i'm using default, check tangent normal if using normal map]**

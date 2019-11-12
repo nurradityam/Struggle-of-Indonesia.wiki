@@ -9,7 +9,7 @@ If alpha not defined, will be regular diffuse map.
 1. Naming Rule [*filename*_normal.ddt] ex: dika_normal.ddt
 2. RGB Channel = normal map
 3. Alpha Channel = Glossines Map [black = not shiny, grey = middle, white = shiny]
-4. Calculate Tangent Space (substance painter) **NEED CHECK**
+4. Calculate Tangent Space (substance painter) **NEED CHECK** [https://aoe3.heavengames.com/cgi-bin/forums/display.cgi?action=ct&f=14,39215,,10]
 5. Normal Map Format = DirectX (Y negative) **NEED CHECK, USE INGAME SHADER TEST OBJECT**
 
 # Texture Conversion

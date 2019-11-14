@@ -4,7 +4,7 @@
 3. Export uv map. format jpeg (just in case if somebody in the team want to do texturing using photoshop)
 
 # 3dsmax 8
-4. Import exported OBJ file
+4. Import exported OBJ file (also check the UV, sometimes 3dsmax reset it)
 5. Make sure model is Z-up
 6. Assign shader (use "AOE3 Material Selector" shader)
 7. Assign diffuse map slot, format TGA

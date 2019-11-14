@@ -1,5 +1,5 @@
 # Maya 
-1. Modeling+UV mapping
+1. Modeling+UV mapping(WARNING, AOE3 ONLY SUPPORT 0-1 UV SPACE, BEYOND THAT WILL RESULT BLACK TEXTURE!)
 2. Export as single object. format OBJ **[SPECIFY SETTING]**
 3. Export uv map. format jpeg (just in case if somebody in the team want to do texturing using photoshop)
 

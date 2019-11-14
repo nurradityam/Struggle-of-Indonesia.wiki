@@ -1,6 +1,7 @@
-# Maya 
+# Maya 2019
 1. Modeling+UV mapping(WARNING, AOE3 ONLY SUPPORT 0-1 UV SPACE, BEYOND THAT WILL RESULT BLACK TEXTURE!)
-2. Export as single object. format OBJ **[SPECIFY SETTING]**
+2. Export as single object. format OBJ
+![maya-2019-obj-setting](https://drive.google.com/uc?export=view&id=1LGu3bSMsNJrqVVIHXy4z12dzJfAdn9vv)
 3. Export uv map. format jpeg (just in case if somebody in the team want to do texturing using photoshop)
 
 # 3dsmax 8

@@ -18,5 +18,7 @@
 **TODO: ADD CHART FILE SIZE BASED RESOLUTION**
 
 References:
+
 [[1] "Advanced Texturing" by Tilanus Commodor](https://aoe3.heavengames.com/modding/tutorials/beginner/Texturing/texturing)
+
 [[2] "How to add advanced materials to your models" by Titan Joker](https://aoe3.heavengames.com/cgi-bin/forums/display.cgi?action=ct&f=14,39215,,10)
